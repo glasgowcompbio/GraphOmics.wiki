@@ -6,7 +6,13 @@ $ less /etc/systemd/system/pals.service
 $ sudo systemctl restart pals
 ```
 
-Update and Restart WebOmics
+Restart WebOmics
+```
+$ less /etc/systemd/system/webomics.service
+$ sudo systemctl restart webomics
+```
+
+Update and restart WebOmics manually
 ```
 $ cd WebOmics/
 $ cd web_omics/
